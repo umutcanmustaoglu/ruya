@@ -48,6 +48,4 @@ GitHub Pages için `.github/workflows/deploy.yml`, `main` dalındaki değişikli
 
 ## Yayın durumu
 
-Kaynak kodu herkese açık [GitHub deposunda](https://github.com/umutcanmustaoglu/ruya) bulunmaktadır. Canlı site adresi, GitHub Pages ilk dağıtımı tamamlandığında eklenecektir.
-
-Beklenen Pages adresi: <https://umutcanmustaoglu.github.io/ruya/>.
+Kaynak kodu herkese açık [GitHub deposunda](https://github.com/umutcanmustaoglu/ruya) bulunmaktadır. Uygulama [GitHub Pages üzerinde canlıdır](https://umutcanmustaoglu.github.io/ruya/); `main` dalındaki `/docs` klasöründen yayınlanır.
