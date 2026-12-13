@@ -64,7 +64,7 @@ Proje planı, arayüz içeriği ve dokümantasyon hazırlanırken ChatGPT'den fi
 
 ## Yayınlama
 
-`npm run build` komutu `dist/` klasörüne statik site üretir. GitHub Pages dağıtımı `.github/workflows/deploy.yml` ile `main` dalına push olduğunda otomatik çalışır. GitHub deposunda **Settings → Pages → Build and deployment → Source** alanı **GitHub Actions** seçili olmalıdır. Depo adı `ruya` olduğundan Pages derlemesinde `/ruya/` yolu kullanılır.
+`npm run build` komutu `dist/` klasörüne statik site üretir. `.github/workflows/deploy.yml`, `main` dalına push olduğunda siteyi derleyip `docs/` klasörüne kopyalar. GitHub deposunda **Settings → Pages → Build and deployment → Source** alanı **Deploy from a branch**, branch **main**, folder **/docs** olarak seçilmelidir. Depo adı `ruya` olduğundan Pages derlemesinde `/ruya/` yolu kullanılır.
 
 Beklenen canlı adres: <https://umutcanmustaoglu.github.io/ruya/>. İlk yayın tamamlanınca bu bağlantı kullanılabilir olacaktır.
 
@@ -77,7 +77,7 @@ Beklenen canlı adres: <https://umutcanmustaoglu.github.io/ruya/>. İlk yayın t
 - [x] Proje açıklaması, teknoloji seçimi ve kurulum adımları
 - [x] Veri modeli, yapay zekâ kullanımı ve deneysel tahmin sınırlaması
 - [x] Uygulama ekran görüntüsü
-- [x] GitHub Pages için otomatik dağıtım iş akışı
+- [x] GitHub Pages için otomatik site derleme ve yayın klasörü güncelleme
 - [x] Herkese açık GitHub deposuna gönderim
 - [ ] Canlı yayın bağlantısı (GitHub Pages dağıtımı bekleniyor)
 

@@ -40,7 +40,7 @@ npm.cmd run dev
 npm.cmd run build
 ```
 
-GitHub Pages dağıtımı `.github/workflows/deploy.yml` ile otomatik kurulur. `main` dalına gönderilen her değişiklik projeyi derleyip GitHub Pages'e yayınlar. Depo adı `ruya` olduğundan derlemede `/ruya/` alt yolu kullanılır.
+GitHub Pages için `.github/workflows/deploy.yml`, `main` dalındaki değişiklikleri derler ve çıktı dosyalarını `docs/` klasörüne kopyalar. Pages kaynağı `main` dalındaki `/docs` klasörü olarak ayarlanır. Depo adı `ruya` olduğundan derlemede `/ruya/` alt yolu kullanılır.
 
 ## Ekran görüntüsü
 
