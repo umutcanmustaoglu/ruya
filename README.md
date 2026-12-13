@@ -64,7 +64,7 @@ Proje planı, arayüz içeriği ve dokümantasyon hazırlanırken ChatGPT'den fi
 
 ## Yayınlama
 
-`npm run build` komutu `dist/` klasörüne statik site üretir. Netlify veya Vercel'e GitHub deposunu bağlayıp build komutu olarak `npm run build`, yayın klasörü olarak `dist` seçin. Bu proje içinde yayına hazır yapılandırma vardır; GitHub deposu ve canlı yayın hesabı kullanıcı hesabına bağlı olduğundan yayın adımı depoya erişim sağlandığında tamamlanır.
+`npm run build` komutu `dist/` klasörüne statik site üretir. GitHub Pages dağıtımı `.github/workflows/deploy.yml` ile `main` dalına push olduğunda otomatik çalışır. GitHub deposunda **Settings → Pages → Build and deployment → Source** alanı **GitHub Actions** seçili olmalıdır. Depo adı `ruya` olduğundan Pages derlemesinde `/ruya/` yolu kullanılır.
 
 ## Ekran görüntüsü
 
@@ -75,7 +75,8 @@ Proje planı, arayüz içeriği ve dokümantasyon hazırlanırken ChatGPT'den fi
 - [x] Proje açıklaması, teknoloji seçimi ve kurulum adımları
 - [x] Veri modeli, yapay zekâ kullanımı ve deneysel tahmin sınırlaması
 - [x] Uygulama ekran görüntüsü
-- [x] Netlify için `dist/` yayın yapılandırması
-- [ ] Herkese açık GitHub deposu ve canlı yayın bağlantısı
+- [x] GitHub Pages için otomatik dağıtım iş akışı
+- [x] Herkese açık GitHub deposuna gönderim
+- [ ] Canlı yayın bağlantısı (GitHub Pages iş akışı tamamlanınca eklenecek)
 
 Öğretmene verilebilecek kısa özet: [docs/proje-ozeti.md](docs/proje-ozeti.md).

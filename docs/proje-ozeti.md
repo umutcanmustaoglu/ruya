@@ -40,7 +40,7 @@ npm.cmd run dev
 npm.cmd run build
 ```
 
-Netlify ayarları `netlify.toml` içinde tanımlıdır. Derleme komutu `npm run build`, yayın klasörü `dist` olur.
+GitHub Pages dağıtımı `.github/workflows/deploy.yml` ile otomatik kurulur. `main` dalına gönderilen her değişiklik projeyi derleyip GitHub Pages'e yayınlar. Depo adı `ruya` olduğundan derlemede `/ruya/` alt yolu kullanılır.
 
 ## Ekran görüntüsü
 
@@ -48,4 +48,4 @@ Netlify ayarları `netlify.toml` içinde tanımlıdır. Derleme komutu `npm run 
 
 ## Yayın durumu
 
-Proje Netlify'da yayınlanmaya hazırdır. Herkese açık GitHub deposu ve canlı site adresi, hesap bağlantısı ve depo hedefi belirlendikten sonra bu bölüme eklenecektir.
+Kaynak kodu herkese açık [GitHub deposunda](https://github.com/umutcanmustaoglu/ruya) bulunmaktadır. Canlı site adresi, GitHub Pages ilk dağıtımı tamamlandığında eklenecektir.
