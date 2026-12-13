@@ -66,6 +66,8 @@ Proje planı, arayüz içeriği ve dokümantasyon hazırlanırken ChatGPT'den fi
 
 `npm run build` komutu `dist/` klasörüne statik site üretir. GitHub Pages dağıtımı `.github/workflows/deploy.yml` ile `main` dalına push olduğunda otomatik çalışır. GitHub deposunda **Settings → Pages → Build and deployment → Source** alanı **GitHub Actions** seçili olmalıdır. Depo adı `ruya` olduğundan Pages derlemesinde `/ruya/` yolu kullanılır.
 
+Beklenen canlı adres: <https://umutcanmustaoglu.github.io/ruya/>. İlk yayın tamamlanınca bu bağlantı kullanılabilir olacaktır.
+
 ## Ekran görüntüsü
 
 ![Rüya İzleri uygulamasının genel bakış ekranı](docs/screenshot.png)
@@ -77,6 +79,6 @@ Proje planı, arayüz içeriği ve dokümantasyon hazırlanırken ChatGPT'den fi
 - [x] Uygulama ekran görüntüsü
 - [x] GitHub Pages için otomatik dağıtım iş akışı
 - [x] Herkese açık GitHub deposuna gönderim
-- [ ] Canlı yayın bağlantısı (GitHub Pages iş akışı tamamlanınca eklenecek)
+- [ ] Canlı yayın bağlantısı (GitHub Pages dağıtımı bekleniyor)
 
 Öğretmene verilebilecek kısa özet: [docs/proje-ozeti.md](docs/proje-ozeti.md).
